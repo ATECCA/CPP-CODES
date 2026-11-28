@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/ATECCA/CPP-CODES/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/ATECCA/CPP-CODES/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/ATECCA/CPP-CODES/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/ATECCA/CPP-CODES/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/ATECCA/CPP-CODES/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Bit Manipulation
 |  |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/ATECCA/CPP-CODES/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/ATECCA/CPP-CODES/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/ATECCA/CPP-CODES/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/ATECCA/CPP-CODES/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/ATECCA/CPP-CODES/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
