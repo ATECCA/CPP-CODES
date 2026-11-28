@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/ATECCA/CPP-CODES/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/ATECCA/CPP-CODES/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/ATECCA/CPP-CODES/tree/master/1025-divisor-game) |
+| [1137-n-th-tribonacci-number](https://github.com/ATECCA/CPP-CODES/tree/master/1137-n-th-tribonacci-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -21,11 +22,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/ATECCA/CPP-CODES/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/ATECCA/CPP-CODES/tree/master/0746-min-cost-climbing-stairs) |
 | [1025-divisor-game](https://github.com/ATECCA/CPP-CODES/tree/master/1025-divisor-game) |
+| [1137-n-th-tribonacci-number](https://github.com/ATECCA/CPP-CODES/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/ATECCA/CPP-CODES/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/ATECCA/CPP-CODES/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/ATECCA/CPP-CODES/tree/master/1137-n-th-tribonacci-number) |
 ## Array
 |  |
 | ------- |
