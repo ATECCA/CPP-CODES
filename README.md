@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0190-reverse-bits](https://github.com/ATECCA/CPP-CODES/tree/master/0190-reverse-bits) |
 | [0338-counting-bits](https://github.com/ATECCA/CPP-CODES/tree/master/0338-counting-bits) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/ATECCA/CPP-CODES/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Two Pointers
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/ATECCA/CPP-CODES/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/ATECCA/CPP-CODES/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/ATECCA/CPP-CODES/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/ATECCA/CPP-CODES/tree/master/0190-reverse-bits) |
 ## Tree
 |  |
 | ------- |
