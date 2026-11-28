@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/ATECCA/CPP-CODES/tree/master/0148-sort-list) |
 | [0392-is-subsequence](https://github.com/ATECCA/CPP-CODES/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/ATECCA/CPP-CODES/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/ATECCA/CPP-CODES/tree/master/0680-valid-palindrome-ii) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/ATECCA/CPP-CODES/tree/master/0148-sort-list) |
 | [0455-assign-cookies](https://github.com/ATECCA/CPP-CODES/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/ATECCA/CPP-CODES/tree/master/0561-array-partition) |
 | [0976-largest-perimeter-triangle](https://github.com/ATECCA/CPP-CODES/tree/master/0976-largest-perimeter-triangle) |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ATECCA/CPP-CODES/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ATECCA/CPP-CODES/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/ATECCA/CPP-CODES/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/ATECCA/CPP-CODES/tree/master/0148-sort-list) |
 ## Tree
 |  |
 | ------- |
@@ -170,4 +173,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/ATECCA/CPP-CODES/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/ATECCA/CPP-CODES/tree/master/0148-sort-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/ATECCA/CPP-CODES/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
